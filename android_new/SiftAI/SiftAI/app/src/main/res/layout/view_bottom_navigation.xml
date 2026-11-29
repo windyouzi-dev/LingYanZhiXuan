@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/layout_nav"
+    android:layout_width="match_parent"
+    android:layout_height="70dp"
+    android:background="@drawable/bg_bottom_nav"
+    android:elevation="12dp"
+    android:orientation="horizontal"
+    android:paddingStart="12dp"
+    android:paddingTop="6dp"
+    android:paddingEnd="12dp"
+    android:paddingBottom="4dp">
+
+    <LinearLayout
+        android:id="@+id/layout_home"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?attr/selectableItemBackgroundBorderless"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <FrameLayout
+            android:layout_width="50dp"
+            android:layout_height="30dp"
+            android:background="@drawable/bg_nav_indicator"
+            android:duplicateParentState="true">
+
+            <ImageView
+                android:id="@+id/ivhome"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:layout_gravity="center"
+                android:contentDescription="首页"
+                android:duplicateParentState="true"
+                android:src="@drawable/ic_nav_home"
+                android:tint="@color/nav_icon_tint" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/tvhome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="1dp"
+            android:duplicateParentState="true"
+            android:text="首页"
+            android:textColor="@color/nav_text_color"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/layout_chart"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?attr/selectableItemBackgroundBorderless"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <FrameLayout
+            android:layout_width="50dp"
+            android:layout_height="30dp"
+            android:background="@drawable/bg_nav_indicator"
+            android:duplicateParentState="true">
+
+            <ImageView
+                android:id="@+id/ivchart"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:layout_gravity="center"
+                android:contentDescription="图表"
+                android:duplicateParentState="true"
+                android:src="@drawable/ic_nav_chart"
+                android:tint="@color/nav_icon_tint" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/tvchart"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="1dp"
+            android:duplicateParentState="true"
+            android:text="图表"
+            android:textColor="@color/nav_text_color"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/layout_category"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?attr/selectableItemBackgroundBorderless"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <FrameLayout
+            android:layout_width="50dp"
+            android:layout_height="30dp"
+            android:background="@drawable/bg_nav_indicator"
+            android:duplicateParentState="true">
+
+            <ImageView
+                android:id="@+id/ivcategory"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:layout_gravity="center"
+                android:contentDescription="分类"
+                android:duplicateParentState="true"
+                android:src="@drawable/ic_nav_category"
+                android:tint="@color/nav_icon_tint" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/tvcategory"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="1dp"
+            android:duplicateParentState="true"
+            android:text="分类"
+            android:textColor="@color/nav_text_color"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</LinearLayout>

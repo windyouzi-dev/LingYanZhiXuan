@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.灵眼智能视觉智能分拣系统SiftAI" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.灵眼智能视觉智能分拣系统SiftAI" parent="Base.Theme.灵眼智能视觉智能分拣系统SiftAI" />
+</resources>
